@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.egg-info/
+build/
+dist/
+*.otio
+*.mp4
+*.wav
+*.srt
+*.json
+*.env
+Trial/
+Edit*/
